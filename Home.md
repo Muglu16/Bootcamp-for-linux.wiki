@@ -7,4 +7,4 @@ the installer sees from windows recisteries what kind of hardware you have. You 
 Installer makes FAT partition. It installs the modified iso to there as a bootable usbe. Then we reboot and boot to the partiotion. You may install it along side windows. The installer asks you to either delete windows or make an other partition whit EXT and install it slef there. 
 I haven't figured out how to delete the FAT partition yet, whitout modifien the distro. Could a kernel module be enough?
 
-If you think this wouldn't work; tell why please.
+If you think this wouldn't work, or think this wouldn't work error free; tell why please.
