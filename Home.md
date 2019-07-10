@@ -1,0 +1,8 @@
+Welcome to the Bootcamp-for-linux wiki!
+
+
+First you install the installer.exe 
+
+the installer sees from windows recisteries what kind of hardware you have. You import a iso or choose supported distro from the list. When we see hardware that which drivers aren't in kernel yet. We can make a installer that adds the kernel extensios to the installers kernel.
+Installer makes FAT partition. It installs the modified iso to there as a bootable usbe. Then we reboot and boot to the partiotion. You may install it along side windows. The installer asks you to either delete windows or make an other partition whit EXT and install it slef there. 
+I haven't figured out how to delete the FAT partition yet, whitout modifien the distro.
